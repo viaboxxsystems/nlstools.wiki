@@ -147,12 +147,12 @@ Refer to the [[Best Practise|best practises]] for a usage description.
 
 ## = Usage of 'nlstools' with maven2
 
-MavenIntegration
+[Maven Integration](Maven-Integration)
 
 ### Using nlstools for a Grails project
 
-GrailsIntegration
+[Grails Integration](Grails-Integration)
 
 ### Using nlstools for a Flex project with maven flex mojos
 
-FlexIntegration
+[Flex Integration](Flex-Integration)
