@@ -4,7 +4,7 @@ Tools (ant tasks) for I18n management of different locales and their translation
 
 ## What's new?
 
-  - ReleaseNotes
+  - [Release Notes](Release-Notes)
 
 # API documentation
 
