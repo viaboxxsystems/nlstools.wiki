@@ -1,4 +1,5 @@
 Welcome to the nlstools wiki!
 
-see BestPratice
-see ReleaseNotes
+see Overview
+see Release-Notes
+see Best-Pratice
