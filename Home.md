@@ -93,7 +93,7 @@ current info, see http://code.google.com/p/nlstools/source/browse/trunk/pom.xml
 ```
 
 
-### = XML Attributes and Elements =
+### XML Attributes and Elements
 
 ```
   - Element: bundles
