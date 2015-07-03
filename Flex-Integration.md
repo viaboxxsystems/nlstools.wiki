@@ -63,7 +63,7 @@ under the build section of the pom place something like this to generate a flex 
             </plugin>
 ```
 
-## = Flex I18nKeys.as
+## Flex I18nKeys.as
 
 This generates:
 
