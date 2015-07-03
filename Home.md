@@ -145,7 +145,7 @@ http://nlstools.googlecode.com/svn/wiki/excelExample.png
 Refer to the [[Example Project|example project]] for a runnable demonstration.
 Refer to the [[Best Practise|best practises]] for a usage description.
 
-## = Usage of 'nlstools' with maven2
+## Usage of 'nlstools' with maven2
 
 [Maven Integration](Maven-Integration)
 
