@@ -2,7 +2,14 @@
 
 # Release notes: nlstools
 
-## 2.6.2-SNAPSHOT (current source)
+## 2.6.3-SNAPSHOT (current source)
+
+## 2.6.2 (24.11.2015)
+  - supporting sql oracle and postgres dialect
+  - supporting groovy-enum
+  - runtime class Msg (groovy)
+  - groovy compiler added to build (optional)
+  - BUILD with JAVA 8
 
 ## 2.6.1 (27.11.2014)
 
