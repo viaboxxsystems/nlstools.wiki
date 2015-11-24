@@ -156,3 +156,9 @@ Refer to the [[Best Practise|best practises]] for a usage description.
 ### Using nlstools for a Flex project with maven flex mojos
 
 [Flex Integration](Flex-Integration)
+
+### Gradle Integration
+[Gradle Integration](Gradle-Integration)
+
+### Groovy Support
+[Groovy Support](Groovy-Support)
