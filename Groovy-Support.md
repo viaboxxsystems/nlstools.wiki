@@ -14,8 +14,8 @@ Set option writeInterface to 'groovy-enum':
                     propertyPath: "$generatedI18nSources/resources")
 
 This could generate the enum:
-     import de.viaboxx.nls.Msg
 
+     import de.viaboxx.nls.Msg
 
      /**
      * contains keys of resource bundle vtouch/bundles/dhl/Global/Global.
