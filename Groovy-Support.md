@@ -18,7 +18,7 @@ This could generate the enum:
      import de.viaboxx.nls.Msg
 
      /**
-     * contains keys of resource bundle vtouch/bundles/dhl/Global/Global.
+     * contains keys of resource bundle vtouch/bundles/Global.
      * THIS FILE HAS BEEN GENERATED AUTOMATICALLY - DO NOT ALTER!
      */
      enum GlobalMsg implements Msg {
@@ -32,7 +32,7 @@ This could generate the enum:
        }
 
        static String getBUNDLE_NAME() {
-         return "vtouch/bundles/dhl/Global/Global"
+         return "vtouch/bundles/Global"
        }
      }
 
