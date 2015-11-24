@@ -1,4 +1,6 @@
-How to use the nlstools tasks in a build.gradle script 
+How to use the nlstools tasks in a build.gradle script.
+The script includes generateBundles task in the build lifecycle.
+The script offers additional tasks: bundlesExportExcel, bundlesImportExcel 
 
     def generatedI18nSources = 'generated/i18n/src/main'
     configurations {
