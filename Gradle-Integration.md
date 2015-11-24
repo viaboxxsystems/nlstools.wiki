@@ -1,3 +1,5 @@
+How to use the nlstools tasks in a build.gradle script 
+
    def generatedI18nSources = 'generated/i18n/src/main'
    configurations {
       nlstools
