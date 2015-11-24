@@ -1,11 +1,11 @@
 How to use the nlstools tasks in a build.gradle script 
 
-   def generatedI18nSources = 'generated/i18n/src/main'
-   configurations {
+    def generatedI18nSources = 'generated/i18n/src/main'
+    configurations {
       nlstools
-   }
+    }
  
-   dependencies {
+    dependencies {
         nlstools ["de.viaboxx:nlstools:2.6.2",
                  'org.apache.poi:poi:3.13']
     }
