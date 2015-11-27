@@ -6,6 +6,7 @@
 
 
 ## 2.6.4 (27.11.2015)
+  - Excel- and XML-Format have column/element "Alias"
   - support for aliases per entry
   - generate description and aliases into java / groovy interface (not yet into flex interface)
   - changed SQL for oracle and postgres
