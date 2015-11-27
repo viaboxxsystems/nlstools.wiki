@@ -2,7 +2,19 @@
 
 # Release notes: nlstools
 
-## 2.6.3-SNAPSHOT (current source)
+## 2.6.5-SNAPSHOT (current source)
+
+
+## 2.6.4 (27.11.2015)
+  - support for aliases per entry
+  - generate description and aliases into java / groovy interface (not yet into flex interface)
+  - changed SQL for oracle and postgres
+  - example for postgres SQL schema provided
+  - fixed NPE in ConvertBundlesTask when options is null
+
+## 2.6.3
+  - new option attribute for convertbundles task, value "-no-texts"
+   to store bundles JSON or XML without the texts (only the bundles and their attributes, not the texts)
 
 ## 2.6.2 (24.11.2015)
   - supporting sql oracle and postgres dialect
