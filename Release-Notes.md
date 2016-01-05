@@ -2,8 +2,13 @@
 
 # Release notes: nlstools
 
-## 2.6.5-SNAPSHOT (current source)
+## 2.6.7-SNAPSHOT (current source)
 
+## 2.6.6 (05.01.2016)
+  - support for Groovy method getSQL_DOMAIN() in generated Msg enum.
+
+## 2.6.5
+  - some utility methods on Msg trait and a unit test, e.g. classBundleAndCode, classDotCode, getClassDotCode(args)
 
 ## 2.6.4 (27.11.2015)
   - Excel- and XML-Format have column/element "Alias"
