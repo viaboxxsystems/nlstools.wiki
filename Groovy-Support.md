@@ -33,11 +33,16 @@ This could generate the enum:
 
        static String getBUNDLE_NAME() {
          return "vtouch/bundles/Global"
+       }  
+       static String getSQL_DOMAIN() {
+         return "G01"
        }
      }
 
 You need a runtime dependency to nlstools groovy Trait 'Msg' to use the enum.
 The enums are useful if the app has multiple message bundles, split into separate MessageSources (org.springframework.context.MessageSource). Each enum contains the 'code' in the bundle and the bundleName.
+
+Method getSQL_DOMAIN() will only be generated when the bundle has a sqldomain set. (in common cases you don't need this).
 
 Example (snippet):
 
