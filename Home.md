@@ -21,7 +21,7 @@ Some [ant](http://ant.apache.org/)-tasks. You can use them with ant or maven2 (w
   <dependency>
     <groupId>de.viaboxx</groupId>
     <artifactId>nlstools</artifactId>
-    <version>2.5.9</version>
+    <version>2.6.6</version>
   </dependency>
 ```
 
