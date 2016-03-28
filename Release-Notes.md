@@ -2,7 +2,14 @@
 
 # Release notes: nlstools
 
-## 2.6.7-SNAPSHOT (current source)
+## 2.6.8-SNAPSHOT (current source)
+ - upgraded dependency from xstream version 1.4.7 to 1.4.9
+
+## 2.6.7 (27.01.2016)
+  - Improvement: using File instead of String in many tasks. 
+  support added to filter by bundle-names in MergeLocaleTask. 
+  defaulting to "all locales" when no specific locales given in many tasks.
+  - support bundle-name-filtering for DiffMergeLocaleTask and MergeLocaleTask
 
 ## 2.6.6 (05.01.2016)
   - support for Groovy method getSQL_DOMAIN() in generated Msg enum.
