@@ -1,8 +1,14 @@
 # What's new in releases of nlstools?
 
 # Release notes: nlstools
+## 2.6.9-SNAPSHOT (current source)
 
-## 2.6.8-SNAPSHOT (current source)
+## 2.6.8 (16.08.2017)
+ - FIXED: review=true for empty texts will not get lost during Excel import/export
+ - ADDED: Excel cell comments for empty or to-be-reviews entries
+ - jettison upgrade to version 1.3.8
+ - !new Feature ADDED!: support for typescript and ng2translate 
+ - upgraded mvn-plugins, groovy-all (2.4.6), commons-lang3 (2.4), ant (1.9.7), poi (3.14)
  - upgraded dependency from xstream version 1.4.7 to 1.4.9
 
 ## 2.6.7 (27.01.2016)
